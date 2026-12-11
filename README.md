@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Ranya👋
 
-<!--
-**ranyaproject/ranyaproject** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 IT Student | Aspiring Cloud Engineer ☁️
 
-Here are some ideas to get you started:
+I'm an IT student passionate about technology, cloud computing, and infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing my skills in Cloud Computing, Linux, Networking, and DevOps.
+
+### 🚀 About Me
+- 🎓 Studying Information Technology.
+- ☁️ Interested in Cloud Computing and Cloud Infrastructure.
+- 💻 Learning Linux, Python, and Networking.
+- 🔍 Exploring DevOps and Automation.
+- 📚 Always learning new technologies.
+
+### 🛠️ Technical Skills
+- **Programming:** Python, SQL
+- **Operating Systems:** Linux, Windows
+- **Networking:** TCP/IP, DNS, DHCP
+- **Cloud:** AWS / Azure (learning)
+- **Tools:** Git, GitHub, Docker
+
+### 📂 My Projects
+- Academic projects
+- Cloud and networking projects
+- Python applications
+- Database administration projects
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/rania-trabelsi-4a6b621ba?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+
+---
+⭐ Thanks for visiting my profile!
